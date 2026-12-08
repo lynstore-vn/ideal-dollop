@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chính sách riêng tư – rclone autoedit</title>
+<title>Chính sách riêng tư – Lyn Store và rclone autoedit</title>
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; line-height: 1.6; color: #222;
          max-width: 720px; margin: 0 auto; padding: 32px 20px 60px; }
   h1 { font-size: 1.6em; margin-bottom: .2em; }
-  h2 { font-size: 1.15em; margin-top: 1.8em; }
+  h2 { font-size: 1.3em; margin-top: 2em; }
+  h3 { font-size: 1.05em; margin-top: 1.5em; }
   .note { color: #555; font-size: .95em; }
   hr { border: 0; border-top: 1px solid #ddd; margin: 40px 0; }
   a { color: #0b57d0; }
@@ -16,84 +17,112 @@
 </head>
 <body>
 <p><a href="index.html">← Trang chủ</a></p>
-<h1>Chính sách riêng tư – rclone autoedit</h1>
-<p class="note">Ngày cập nhật: 03/12/2026</p>
+<h1>Chính sách riêng tư – Lyn Store</h1>
+<p class="note">Ngày cập nhật: 08/12/2026</p>
 
-<p>“rclone autoedit” là công cụ tự động hóa nội bộ, chỉ dùng riêng cho chủ tài khoản (chủ sở hữu tên miền
-lynstore.vn). Trang này mô tả đúng những dữ liệu mà công cụ truy cập và cách xử lý chúng.</p>
+<p>Trang này có hai phần: <strong>Phần A</strong> dành cho khách mua hàng của Lyn Store; <strong>Phần B</strong> nói về
+“rclone autoedit”, công cụ chỉnh sửa video dùng riêng của chủ cửa hàng.</p>
 
-<h2>1. Dữ liệu được truy cập</h2>
+<h2>Phần A. Thông tin của khách mua hàng</h2>
+
+<h3>1. Cửa hàng ghi lại những gì</h3>
+<p>Khi bạn đặt hàng, cửa hàng ghi lại thông tin có trong đơn hàng của bạn: tên, số điện thoại, tên Zalo, địa chỉ,
+ngày mua, sản phẩm, số lượng và giá tiền. Cửa hàng cũng giữ ảnh hóa đơn hoặc tin nhắn đơn hàng.</p>
+
+<h3>2. Dùng để làm gì</h3>
+<p>Để xử lý và giao đơn hàng, xem lại lịch sử mua và hỗ trợ bạn sau khi mua. Không dùng cho quảng cáo của bên khác.</p>
+
+<h3>3. Được xử lý và lưu ở đâu</h3>
 <ul>
-  <li>Công cụ chỉ kết nối với <strong>Google Drive của chính chủ tài khoản</strong>, sau khi chủ tài khoản tự đăng nhập
-    và đồng ý trên trang của Google.</li>
-  <li>Quyền mà Google cấp là quyền truy cập Google Drive của chủ tài khoản. Trên thực tế, công cụ chỉ đọc và ghi trong
-    <strong>hai thư mục do chủ tài khoản chỉ định</strong>: thư mục chứa video cần chỉnh sửa và thư mục lưu kết quả.</li>
-  <li>Dữ liệu được xử lý: các file video trong thư mục đó (hình ảnh và âm thanh trong video), cùng tên file.</li>
-  <li>Công cụ <strong>không thu thập dữ liệu của người khác</strong>, không có người dùng nào khác ngoài chủ tài khoản.</li>
+  <li><strong>Google</strong> (Google Sheets và Google Drive): nơi lưu thông tin đơn hàng và ảnh hóa đơn, trong tài khoản
+    riêng của chủ cửa hàng, không công khai.</li>
+  <li><strong>OpenAI</strong> (dịch vụ API): ảnh hóa đơn hoặc tin nhắn đơn hàng, gồm cả thông tin của bạn trong đó, được gửi
+    tới OpenAI để máy đọc và chuyển thành dữ liệu đơn hàng. OpenAI xử lý và lưu dữ liệu này theo chính sách của họ
+    (<a href="https://openai.com/policies/" rel="noopener">openai.com/policies</a>).</li>
+  <li><strong>Telegram</strong>: chủ cửa hàng gửi ảnh hóa đơn hoặc tin nhắn đơn hàng vào một cuộc trò chuyện riêng trên
+    Telegram để đưa vào hệ thống. Nội dung đó được lưu trong cuộc trò chuyện này.</li>
+</ul>
+<p>Máy chủ của các dịch vụ này có thể đặt ngoài Việt Nam. Máy đọc có thể nhầm, nên chủ cửa hàng có thể xem và sửa lại đơn.</p>
+
+<h3>4. Chia sẻ</h3>
+<p>Cửa hàng <strong>không bán</strong> thông tin của bạn và <strong>không chia sẻ</strong> cho bên thứ ba nào khác ngoài
+ba dịch vụ xử lý nêu ở mục 3.</p>
+
+<h3>5. Lưu trong bao lâu</h3>
+<p>Thông tin được lưu tới khi cửa hàng không còn cần cho các mục đích ở mục 2, hoặc tới khi bạn yêu cầu xóa.</p>
+
+<h3>6. Quyền của bạn</h3>
+<p>Bạn có thể yêu cầu <strong>xem, sửa hoặc xóa</strong> thông tin của mình bất cứ lúc nào, qua:
+<strong>Zalo/SĐT 0397921896 (Lyn Store)</strong>. Cửa hàng có thể hỏi lại một vài chi tiết để chắc chắn đó đúng là thông tin của bạn.</p>
+
+<h2>Phần B. Công cụ “rclone autoedit”</h2>
+<p>“rclone autoedit” là công cụ tự động hóa nội bộ để chỉnh sửa video, chỉ dùng riêng cho chủ tài khoản (chủ sở hữu tên miền
+lynstore.vn). Công cụ này tách biệt với việc xử lý đơn hàng ở Phần A.</p>
+<ul>
+  <li><strong>Dữ liệu truy cập:</strong> chỉ Google Drive của chính chủ tài khoản, sau khi chủ tài khoản tự đăng nhập và đồng ý
+    trên trang của Google. Google cấp quyền truy cập Drive của chủ tài khoản; trên thực tế công cụ chỉ đọc và ghi trong hai
+    thư mục do chủ tài khoản chỉ định: thư mục video cần chỉnh sửa và thư mục kết quả. Dữ liệu được xử lý là các file video
+    (hình ảnh, âm thanh) và tên file. Công cụ không có người dùng nào khác và không truy cập Google Drive của ai khác.</li>
+  <li><strong>Mục đích:</strong> cắt đoạn lặng và đoạn nói lỗi, tạo phụ đề, tạo ảnh bìa và tiêu đề ảnh bìa.</li>
+  <li><strong>Dịch vụ bên ngoài:</strong> âm thanh trong video, lời thoại dạng chữ và một vài khung hình được gửi tới OpenAI để
+    chuyển giọng nói thành chữ, soát chính tả, gợi ý tiêu đề và chọn ảnh bìa. Thông báo (tên video, thời lượng, ảnh bìa, đường
+    dẫn Drive) được gửi tới Telegram của chủ tài khoản; nhật ký được ghi vào Google Sheets của chủ tài khoản.</li>
+  <li><strong>Nơi lưu:</strong> máy tính của chủ tài khoản (tới khi chủ tài khoản tự xóa) và Google Drive của chủ tài khoản.
+    Công cụ không có máy chủ riêng.</li>
+  <li><strong>Chia sẻ:</strong> không bán, không chia sẻ cho bên thứ ba nào ngoài các dịch vụ vừa nêu, không dùng cho quảng cáo.</li>
+  <li><strong>Thu hồi quyền:</strong> tại
+    <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>
+    → chọn “rclone autoedit” → Xóa quyền truy cập.</li>
 </ul>
 
-<h2>2. Dữ liệu dùng để làm gì</h2>
-<p>Chỉ để chỉnh sửa video cho chủ tài khoản: cắt đoạn lặng và đoạn nói lỗi, tạo phụ đề, tạo ảnh bìa và tiêu đề ảnh bìa.</p>
-
-<h2>3. Dịch vụ bên ngoài mà dữ liệu được gửi tới</h2>
-<ul>
-  <li><strong>OpenAI</strong> (dịch vụ API): <strong>âm thanh trong video</strong> được gửi tới OpenAI để chuyển giọng nói
-    thành chữ; <strong>lời thoại dạng chữ</strong> được gửi để soát chính tả và gợi ý tiêu đề; <strong>một vài khung hình
-    trích từ video</strong> được gửi để chọn ảnh bìa. Việc OpenAI xử lý và lưu dữ liệu này tuân theo chính sách của OpenAI
-    dành cho API (<a href="https://openai.com/policies/" rel="noopener">openai.com/policies</a>).</li>
-  <li><strong>Telegram</strong> và <strong>Google Sheets</strong> của chính chủ tài khoản: công cụ gửi thông báo (tên video,
-    thời lượng, ảnh bìa, đường dẫn tới file trên Drive) tới tài khoản Telegram của chủ tài khoản và ghi nhật ký vào một
-    bảng tính Google Sheets của chủ tài khoản.</li>
-</ul>
-
-<h2>4. Dữ liệu được lưu ở đâu</h2>
-<ul>
-  <li>Trên <strong>máy tính của chủ tài khoản</strong> (video gốc tải về, file tạm trong quá trình chỉnh sửa, video thành phẩm),
-    cho tới khi chủ tài khoản tự xóa.</li>
-  <li>Trong <strong>Google Drive của chính chủ tài khoản</strong> (video thành phẩm và ảnh bìa).</li>
-  <li>Công cụ không có máy chủ riêng và không lưu dữ liệu ở nơi nào khác ngoài các nơi nêu ở mục 3 và 4.</li>
-</ul>
-
-<h2>5. Chia sẻ dữ liệu</h2>
-<p>Dữ liệu <strong>không được bán</strong> và <strong>không được chia sẻ</strong> cho bên thứ ba nào, ngoài các dịch vụ
-nêu ở mục 3 để công cụ hoạt động. Không dùng dữ liệu cho quảng cáo.</p>
-
-<h2>6. Trang web này</h2>
-<p>Trang web này không dùng cookie, không có công cụ theo dõi hay quảng cáo. Nhà cung cấp lưu trữ trang web (GitHub Pages) có thể
+<h2>Trang web này</h2>
+<p>Trang web không dùng cookie, không có công cụ theo dõi hay quảng cáo. Nhà cung cấp lưu trữ trang web (GitHub Pages) có thể
 ghi nhật ký truy cập kỹ thuật thông thường.</p>
-
-<h2>7. Cách thu hồi quyền truy cập</h2>
-<p>Chủ tài khoản có thể thu hồi quyền của công cụ bất cứ lúc nào tại trang quản lý quyền của tài khoản Google:
-<a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>
-→ chọn “rclone autoedit” → Xóa quyền truy cập. Sau khi thu hồi, công cụ không thể truy cập Google Drive nữa.</p>
 
 <hr>
 
 <div lang="en">
-<h1>Privacy Policy – rclone autoedit (English)</h1>
-<p class="note">Last updated: December 3, 2026</p>
-<p>“rclone autoedit” is a private, internal automation tool used only by the account owner (the owner of the domain
-lynstore.vn).</p>
+<h1>Privacy Policy (English)</h1>
+<p class="note">Last updated: December 8, 2026</p>
+
+<h2>Part A. Lyn Store customers</h2>
+<ul>
+  <li><strong>What we record:</strong> the details in your order: name, phone number, Zalo name, address, purchase date,
+    products, quantities and prices, plus the invoice photo or order message.</li>
+  <li><strong>Purpose:</strong> to process and deliver orders, review purchase history and support you after purchase.</li>
+  <li><strong>Services that process it:</strong> Google (Sheets and Drive, in the owner's private account) stores order details
+    and invoice photos; OpenAI (API) reads the invoice photo or order message, including your details in it; Telegram carries
+    and stores the photos and messages the owner sends to a private chat to enter orders. Their servers may be outside Vietnam.</li>
+  <li><strong>Sharing:</strong> your information is not sold and not shared with any third party other than these services.</li>
+  <li><strong>Retention:</strong> until it is no longer needed for the purposes above, or until you ask us to delete it.</li>
+  <li><strong>Your rights:</strong> you can ask to see, correct or delete your information at any time via
+    <strong>Zalo/phone 0397921896 (Lyn Store)</strong>.</li>
+</ul>
+
+<h2>Part B. “rclone autoedit”</h2>
+<p>“rclone autoedit” is a private, internal video-editing tool used only by the account owner (the owner of the domain
+lynstore.vn). It is separate from the order processing in Part A.</p>
 <ul>
   <li><strong>Data accessed:</strong> only the owner's own Google Drive, after the owner signs in and grants consent. Google
     grants access to the owner's Drive; in practice the tool only reads and writes two folders chosen by the owner
     (an input folder of videos and an output folder). The data processed is the video files (images and audio) and
-    their file names. No data from any other person is collected.</li>
-  <li><strong>Purpose:</strong> only to edit the owner's videos (remove silences, add subtitles, create a thumbnail and title).</li>
-  <li><strong>Third-party services:</strong> the audio of each video is sent to OpenAI to transcribe speech to text; the
-    transcript text is sent to OpenAI for spell-checking and title suggestions; a few frames from the video are sent to
-    OpenAI to choose a thumbnail. OpenAI's API policies apply. Notifications (video name, duration, thumbnail, Drive link)
-    are sent to the owner's own Telegram account, and a log is written to the owner's own Google Sheets spreadsheet.</li>
+    their file names. The tool has no other users and does not access anyone else's Google Drive.</li>
+  <li><strong>Purpose:</strong> only to edit the owner's videos (remove silences and mistakes, add subtitles, create a thumbnail and title).</li>
+  <li><strong>Third-party services:</strong> the audio of each video, the transcript text and a few frames are sent to OpenAI
+    to transcribe speech, check spelling, suggest titles and choose a thumbnail. OpenAI's API policies apply. Notifications
+    (video name, duration, thumbnail, Drive link) are sent to the owner's own Telegram account, and a log is written to the
+    owner's own Google Sheets spreadsheet.</li>
   <li><strong>Storage:</strong> on the owner's own computer (until the owner deletes it) and in the owner's own Google Drive.
     The tool has no server of its own.</li>
   <li><strong>Sharing:</strong> data is not sold and not shared with any third party other than the services listed above,
     and is not used for advertising.</li>
-  <li><strong>This website</strong> uses no cookies, trackers or ads. The hosting provider (GitHub Pages) may keep standard
-    technical access logs.</li>
   <li><strong>Revoking access:</strong> at any time at
     <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a> → “rclone autoedit”
     → Remove access.</li>
 </ul>
+
+<h2>This website</h2>
+<p>This website uses no cookies, trackers or ads. The hosting provider (GitHub Pages) may keep standard technical access logs.</p>
 </div>
 </body>
 </html>
